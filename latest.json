@@ -1,1 +1,1 @@
-{"notes":"Current baseline release. No update package published yet - the next fix ships as a code-only package announced here.","package_url":"","published_at":"2026-12-01","sha256":"","size_bytes":0,"version":"1.4.0"}
+{"notes":"Windows fixes: backend startup on clean installs, duplex/color printing (ResetDC), page scroll, printer dropdown. Package publishing pending - install via the full 1.4.1 Windows package for now.","package_url":"","published_at":"2026-12-01","sha256":"","size_bytes":0,"version":"1.4.1"}
