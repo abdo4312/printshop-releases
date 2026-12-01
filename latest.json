@@ -1,8 +1,1 @@
-{
- "version": "1.4.1",
- "package_url": "https://muse.ai/files/1521417174383347/1662567171990432/uzahurfbkoxozkk4kz048x3u/update-1.4.1.zip",
- "sha256": "f3bb63b57dc426cd8ab737cba7e54c5d85566097f403c8df05147e0acca0f629",
- "size_bytes": 163430,
- "notes": "إصلاحات ويندوز: تشغيل الباك إند، طباعة الوجهين والألوان، سكرول الصفحة، وقائمة الطابعات.",
- "published_at": "2026-12-01"
-}
+{"notes":"إصلاح طباعة الويندوز (الوجهين والألوان)، الصور بتطبع كملف واحد، سحب ملفات ZIP، تصحيح تصنيف الصفحات البيضاء، وملفات الأوفيس بتتحول تلقائياً لو الجهاز عليه Microsoft Office.","package_url":"https://muse.ai/files/1521417174383347/1425549166076689/dz522zsoacr9bffzel349hrv/update-1.4.4.zip","published_at":"2026-12-01","sha256":"79510e8c0e171f714e94d13f781b30f28af7195f5f74eea475da1915d54056e8","size_bytes":171403,"version":"1.4.4"}
