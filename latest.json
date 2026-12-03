@@ -1,7 +1,7 @@
 {
-  "version": "1.7.1",
-  "package_url": "https://github.com/abdo4312/printshop-releases/releases/download/v1.7.1/update-1.7.1.zip",
-  "sha256": "c3a35724cd2553fd0f027a55c0b50f9b37c09bc53460a93028fd9d9da41cbb15",
-  "size_bytes": 221648,
-  "notes": "استكمال يدوي للدفعات بعد راحة المكنة مع تنبيه متكرر للطلبات المنتظرة، وقائمة اختيار اليوم في ملخص الإكسل."
+  "version": "1.7.2",
+  "package_url": "https://github.com/abdo4312/printshop-releases/releases/download/v1.7.2/printshop-update-1.7.2.zip",
+  "sha256": "613922653015d5edbf8aa682bf3255b216a499b1a2c2683c0580617defef5217",
+  "size_bytes": 231858,
+  "notes": "Selectable receipt templates (6 designs) with shop color control, plus the full-page category renamed to Ardiya across the app and Excel."
 }
