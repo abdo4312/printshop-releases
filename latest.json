@@ -1,7 +1,7 @@
 {
-  "version": "1.9.0",
-  "package_url": "https://github.com/abdo4312/printshop-releases/releases/download/v1.9.0/update-1.9.0.zip",
-  "sha256": "a98b0d32c8260a1aff8a00142848446f004fa08e3cb5987897f44a62416205e0",
-  "size_bytes": 271650,
-  "notes": "Backup & restore: download the whole shop as one file, restore on any machine, automatic daily copies."
+  "version": "1.10.0",
+  "package_url": "https://github.com/abdo4312/printshop-releases/releases/download/v1.10.0/update-1.10.0.zip",
+  "sha256": "8fa83cef712f67987ccd17cedee29a4bcaddba54232d39262eca3479b0e01990",
+  "size_bytes": 274261,
+  "notes": "Device binding: each copy binds to its first machine and locks if moved; re-activation with the shop key moves it."
 }
