@@ -1,7 +1,7 @@
 {
-  "version": "1.7.2",
-  "package_url": "https://github.com/abdo4312/printshop-releases/releases/download/v1.7.2/printshop-update-1.7.2.zip",
-  "sha256": "613922653015d5edbf8aa682bf3255b216a499b1a2c2683c0580617defef5217",
-  "size_bytes": 231858,
-  "notes": "Selectable receipt templates (6 designs) with shop color control, plus the full-page category renamed to Ardiya across the app and Excel."
+  "version": "1.7.3",
+  "package_url": "https://github.com/abdo4312/printshop-releases/releases/download/v1.7.3/printshop-update-1.7.3.zip",
+  "sha256": "60ffe3637d9b0678361f4a2d569ce460f0b958a1bbfdb047f8ea76c74b8adaba",
+  "size_bytes": 232121,
+  "notes": "Pick specific pages inside a file by typing their numbers (5, 7, 8 or ranges like 3-6, 9) and print only those, or exclude exactly those."
 }
