@@ -1,7 +1,7 @@
 {
-  "version": "1.7.0",
-  "package_url": "https://github.com/abdo4312/printshop-releases/releases/download/v1.7.0/update-1.7.0.zip",
-  "sha256": "d730b6cef3fab39cecbb2d871cf47734b6bde2c9de7db2655e2e03cc51db24c8",
-  "size_bytes": 221446,
-  "notes": "خمس طلبات جديدة: خدمات إضافية بأسعارك (قص/تغليف/تجليد)، تقسيم الطلبات الكبيرة على دفعات مع راحة للمكنة، كشف الصفحات البيضاء مع معاينة قبل الإزالة، إعادة حساب فورية عند تغيير تصنيف صفحة، وتكملة كسور الإجمالي لفوق."
+  "version": "1.7.1",
+  "package_url": "https://github.com/abdo4312/printshop-releases/releases/download/v1.7.1/update-1.7.1.zip",
+  "sha256": "c3a35724cd2553fd0f027a55c0b50f9b37c09bc53460a93028fd9d9da41cbb15",
+  "size_bytes": 221648,
+  "notes": "استكمال يدوي للدفعات بعد راحة المكنة مع تنبيه متكرر للطلبات المنتظرة، وقائمة اختيار اليوم في ملخص الإكسل."
 }
