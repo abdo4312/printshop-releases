@@ -1,7 +1,7 @@
 {
-  "version": "1.8.0",
-  "package_url": "https://github.com/abdo4312/printshop-releases/releases/download/v1.8.0/printshop-update-1.8.0.zip",
-  "sha256": "ba7f441ff5da3b6ed3f8988e48107bd97d7755e65b041593d3a7682973ac5f1f",
-  "size_bytes": 265577,
-  "notes": "New: document scanning - photograph a paper page, the app finds its corners, straightens and cleans it (magic color / B&W), and the pages become a printable file in the order."
+  "version": "1.8.1",
+  "package_url": "https://github.com/abdo4312/printshop-releases/releases/download/v1.8.1/update-1.8.1.zip",
+  "sha256": "76d0f87d11b56062f113ba23242f9a931ebdcfdaa6d1004dc8ea1f90759eb411",
+  "size_bytes": 267857,
+  "notes": "Excel: choosing a date on the summary now shows that day's own tables on the orders, files and payments sheets."
 }
