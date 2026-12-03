@@ -1,7 +1,7 @@
 {
-  "version": "1.7.6",
-  "package_url": "https://github.com/abdo4312/printshop-releases/releases/download/v1.7.6/printshop-update-1.7.6.zip",
-  "sha256": "faa04e16c5688992c15c97ffc85972c2c440ddaa1a7b10a94614f5126455c1f8",
-  "size_bytes": 256497,
-  "notes": "Receipt design preview: a View receipt design button in Settings opens a large live preview - flip between designs and watch it change before you choose."
+  "version": "1.8.0",
+  "package_url": "https://github.com/abdo4312/printshop-releases/releases/download/v1.8.0/printshop-update-1.8.0.zip",
+  "sha256": "ba7f441ff5da3b6ed3f8988e48107bd97d7755e65b041593d3a7682973ac5f1f",
+  "size_bytes": 265577,
+  "notes": "New: document scanning - photograph a paper page, the app finds its corners, straightens and cleans it (magic color / B&W), and the pages become a printable file in the order."
 }
