@@ -1,7 +1,7 @@
 {
-  "version": "1.7.5",
-  "package_url": "https://github.com/abdo4312/printshop-releases/releases/download/v1.7.5/printshop-update-1.7.5.zip",
-  "sha256": "c3f2d44f866e368fa9d50812e3d04e7297269cca4998a37a434530bcb6cf5970",
-  "size_bytes": 255769,
-  "notes": "New brand identity: animated logo intro when the app opens, and the PrintShop logo as the app icon."
+  "version": "1.7.6",
+  "package_url": "https://github.com/abdo4312/printshop-releases/releases/download/v1.7.6/printshop-update-1.7.6.zip",
+  "sha256": "faa04e16c5688992c15c97ffc85972c2c440ddaa1a7b10a94614f5126455c1f8",
+  "size_bytes": 256497,
+  "notes": "Receipt design preview: a View receipt design button in Settings opens a large live preview - flip between designs and watch it change before you choose."
 }
