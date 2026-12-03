@@ -1,7 +1,7 @@
 {
-  "version": "1.7.4",
-  "package_url": "https://github.com/abdo4312/printshop-releases/releases/download/v1.7.4/printshop-update-1.7.4.zip",
-  "sha256": "84508d6596e649610d9aafea90d2d3c21db68c0676fd1e580b768c42892b0160",
-  "size_bytes": 232670,
-  "notes": "Groups sent to different printers now print at the same time instead of one after the other; jobs on the same printer still print in order."
+  "version": "1.7.5",
+  "package_url": "https://github.com/abdo4312/printshop-releases/releases/download/v1.7.5/printshop-update-1.7.5.zip",
+  "sha256": "c3f2d44f866e368fa9d50812e3d04e7297269cca4998a37a434530bcb6cf5970",
+  "size_bytes": 255769,
+  "notes": "New brand identity: animated logo intro when the app opens, and the PrintShop logo as the app icon."
 }
