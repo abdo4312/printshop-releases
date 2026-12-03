@@ -1,7 +1,7 @@
 {
-  "version": "1.8.1",
-  "package_url": "https://github.com/abdo4312/printshop-releases/releases/download/v1.8.1/update-1.8.1.zip",
-  "sha256": "76d0f87d11b56062f113ba23242f9a931ebdcfdaa6d1004dc8ea1f90759eb411",
-  "size_bytes": 267857,
-  "notes": "Excel: choosing a date on the summary now shows that day's own tables on the orders, files and payments sheets."
+  "version": "1.9.0",
+  "package_url": "https://github.com/abdo4312/printshop-releases/releases/download/v1.9.0/update-1.9.0.zip",
+  "sha256": "a98b0d32c8260a1aff8a00142848446f004fa08e3cb5987897f44a62416205e0",
+  "size_bytes": 271650,
+  "notes": "Backup & restore: download the whole shop as one file, restore on any machine, automatic daily copies."
 }
