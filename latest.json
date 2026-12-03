@@ -1,7 +1,1 @@
-{
-  "version": "1.10.0",
-  "package_url": "https://github.com/abdo4312/printshop-releases/releases/download/v1.10.0/update-1.10.0.zip",
-  "sha256": "8fa83cef712f67987ccd17cedee29a4bcaddba54232d39262eca3479b0e01990",
-  "size_bytes": 274261,
-  "notes": "Device binding: each copy binds to its first machine and locks if moved; re-activation with the shop key moves it."
-}
+{"notes":"Protected backend: the Python code now ships compiled, with no readable sources in the installed package. Installer fixes included.","package_url":"https://github.com/abdo4312/printshop-releases/releases/download/v1.11.0/PrintShop-Update-v1.11.0.zip","sha256":"a85a2bad871c2dc0a9a109435a9ac2c3d0ed5dfc7daf2ce8f1d7a3707d50e495","size_bytes":424702,"version":"1.11.0"}
