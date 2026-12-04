@@ -1,7 +1,7 @@
 {
-  "version": "1.13.0",
-  "package_url": "https://github.com/abdo4312/printshop-releases/releases/download/v1.13.0/PrintShop-Update-v1.13.0.zip",
-  "sha256": "00b46553ead67f76f9841f3c2116f33041e52165f12818e85a11204dfc417961",
-  "size_bytes": 430242,
-  "notes": "جديد: تعطيل مجموعة من غير حذفها — ملفاتها لا تُطبع ولا تُحسب لحد ما تفعّلها تاني"
+  "version": "1.13.1",
+  "package_url": "https://github.com/abdo4312/printshop-releases/releases/download/v1.13.1/PrintShop-Update-v1.13.1.zip",
+  "sha256": "e49e901b2dd8240a46efa4921ca2cc6d46e9cbdd9ab8d1817dcb62f4462df787",
+  "size_bytes": 430266,
+  "notes": "إصلاح: المجموعة الجديدة كانت بتتولد وش واحد — دلوقتي بتاخد إعدادات مجموعة الباقي"
 }
