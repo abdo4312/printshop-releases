@@ -1,7 +1,7 @@
 {
-  "version": "1.13.1",
-  "package_url": "https://github.com/abdo4312/printshop-releases/releases/download/v1.13.1/PrintShop-Update-v1.13.1.zip",
-  "sha256": "e49e901b2dd8240a46efa4921ca2cc6d46e9cbdd9ab8d1817dcb62f4462df787",
-  "size_bytes": 430266,
-  "notes": "إصلاح: المجموعة الجديدة كانت بتتولد وش واحد — دلوقتي بتاخد إعدادات مجموعة الباقي"
+  "version": "1.14.0",
+  "package_url": "https://github.com/abdo4312/printshop-releases/releases/download/v1.14.0/PrintShop-Update-v1.14.0.zip",
+  "sha256": "36e674f2ca33428fd7f92387f620a0a1da2d427e89e030af73d9a3f4e5d5bf00",
+  "size_bytes": 433550,
+  "notes": "قاعدة المالك: ملفات الصفحة الواحدة اللي ورا بعض بتروح شغلانة واحدة — والملفات متعددة الصفحات عمرها ما تتدمج"
 }
