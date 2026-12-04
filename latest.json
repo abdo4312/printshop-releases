@@ -1,7 +1,7 @@
 {
-  "version": "1.14.0",
-  "package_url": "https://github.com/abdo4312/printshop-releases/releases/download/v1.14.0/PrintShop-Update-v1.14.0.zip",
-  "sha256": "36e674f2ca33428fd7f92387f620a0a1da2d427e89e030af73d9a3f4e5d5bf00",
-  "size_bytes": 433550,
-  "notes": "قاعدة المالك: ملفات الصفحة الواحدة اللي ورا بعض بتروح شغلانة واحدة — والملفات متعددة الصفحات عمرها ما تتدمج"
+  "version": "1.15.0",
+  "package_url": "https://github.com/abdo4312/printshop-releases/releases/download/v1.15.0/PrintShop-Update-v1.15.0.zip",
+  "sha256": "f84853f64da7a0651c812d3835c1b03c0cb3cefa67bb0292837f1af84f7627fb",
+  "size_bytes": 436945,
+  "notes": "توزيع الشغل بقى بالورق فعلًا: الملفات بتتوزع على المكن حسب عدد الورق (مع حساب الوش وضهر والنسخ)، ولو ملف كبير خلّى مكنة تقيلة ومكنة خفيفة، البرنامج بيقسمه من عند حد صفحة وينقل باقيه للمكنة الخفيفة — وفي الوش وضهر النقل بيتم بورق كامل فمفيش ورقة بتضيع. ملفات البوكلت والتجميع (N-up) والترقيم والنسخ المتعددة مش بتتقسم أبدًا."
 }
