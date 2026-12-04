@@ -1,1 +1,7 @@
-{"notes":"New: send a waiting batch file to another printer mid-order - the operator picks the file and the machine, it prints there at once instead of waiting for the rest to end.","package_url":"https://github.com/abdo4312/printshop-releases/releases/download/v1.12.0/PrintShop-Update-v1.12.0.zip","sha256":"cfbfe6c4fd148de23eb2d5761badc75ccfaaa2d751a05f07b6bb57b74c139668","size_bytes":419905,"version":"1.12.0"}
+{
+  "version": "1.12.1",
+  "package_url": "https://github.com/abdo4312/printshop-releases/releases/download/v1.12.1/PrintShop-Update-v1.12.1.zip",
+  "sha256": "c157b835c7243d6e5bfa663d88a0e47ca0c7a7e94dae56679168513aa8db2ad5",
+  "size_bytes": 421611,
+  "notes": "إصلاح عاجل: ملفات الوش والضهر كانت بتتشارك ورقة واحدة. دلوقتي كل شغلانة وش وضهر بتخلص عند نهاية ورقة كاملة، وكل ملف بيقف في طابور المكنة لوحده."
+}
