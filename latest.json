@@ -1,7 +1,7 @@
 {
-  "version": "1.12.2",
-  "package_url": "https://github.com/abdo4312/printshop-releases/releases/download/v1.12.2/PrintShop-Update-v1.12.2.zip",
-  "sha256": "0bf383ce094c48e964ef91bd8a59efac6d90f86e6fbdf8ec237bc039ba46eca6",
-  "size_bytes": 418761,
-  "notes": "إصلاح جذري: الملفات مش بتتدمج تاني أبدًا — كل ملف بيروح الطابور شغلانة لوحده منفصلة عن اللي بعده، فمفيش ملفين يتشاركوا ورقة وش وضهر."
+  "version": "1.12.3",
+  "package_url": "https://github.com/abdo4312/printshop-releases/releases/download/v1.12.3/PrintShop-Update-v1.12.3.zip",
+  "sha256": "3fe28afb5ae96a7f191b221663684e2de91d9ca9b5c0f5cc7d9dc306c99d5bc0",
+  "size_bytes": 418797,
+  "notes": "إصلاح: ضهر الورق اللاندسكيب كان بيطلع مقلوب على ويندوز — اتجاه القلب بقى فيزيائي صح للبورتريه واللاندسكيب."
 }
