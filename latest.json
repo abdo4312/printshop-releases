@@ -1,7 +1,7 @@
 {
-  "version": "1.18.0",
-  "package_url": "https://github.com/abdo4312/printshop-releases/releases/download/v1.18.0/printshop-update-1.18.0.zip",
-  "sha256": "a6ab8db4663ab2f0f9c04957b421b2df7e40916dd1f033119c4880781bbb53a6",
-  "size_bytes": 443302,
-  "notes": "جديد: شاشة منفصلة لكل عميل — ملفات وحساب كل عميل لوحدهم من غير ما يختلطوا"
+  "version": "1.18.1",
+  "package_url": "https://github.com/abdo4312/printshop-releases/releases/download/v1.18.1/printshop-update-1.18.1.zip",
+  "sha256": "8b38c5deb71bfa4b96187d04e8918fad5b1018582d65f63dbdb9df7cbb9a3262",
+  "size_bytes": 443264,
+  "notes": "شاشات العملاء بقت تتسمى: دوس على اسم الشاشة والزق اسم العميل أو رقم تليفونه من الواتساب"
 }
