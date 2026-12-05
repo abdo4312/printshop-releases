@@ -1,7 +1,7 @@
 {
-  "version": "1.17.1",
-  "package_url": "https://github.com/abdo4312/printshop-releases/releases/download/v1.17.1/printshop-update-1.17.1.zip",
-  "sha256": "e6715012f17db8ce5322e8b3a27251bbbd68c3da57e6885f9862b0c2ec817e97",
-  "size_bytes": 441890,
-  "notes": "مراجعة ما قبل زحمة السبت: إصلاحات في دمج الملفات وتوزيع الشغل والحساب"
+  "version": "1.17.2",
+  "package_url": "https://github.com/abdo4312/printshop-releases/releases/download/v1.17.2/printshop-update-1.17.2.zip",
+  "sha256": "d725d5ad6f58d33f2755107c3424ffb2204f41de64607274b2793ff1b8e76a02",
+  "size_bytes": 441858,
+  "notes": "إصلاح قلب الورق العرضي: ضهر الصفحات العرضية وش وضهر كان بيطلع مقلوب"
 }
