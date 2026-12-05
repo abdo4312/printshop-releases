@@ -1,7 +1,7 @@
 {
-  "version": "1.17.2",
-  "package_url": "https://github.com/abdo4312/printshop-releases/releases/download/v1.17.2/printshop-update-1.17.2.zip",
-  "sha256": "d725d5ad6f58d33f2755107c3424ffb2204f41de64607274b2793ff1b8e76a02",
-  "size_bytes": 441858,
-  "notes": "إصلاح قلب الورق العرضي: ضهر الصفحات العرضية وش وضهر كان بيطلع مقلوب"
+  "version": "1.17.3",
+  "package_url": "https://github.com/abdo4312/printshop-releases/releases/download/v1.17.3/printshop-update-1.17.3.zip",
+  "sha256": "be1f406d11dd7f4fea60143649787bc62fe563e3001997e3145961a57d1f045c",
+  "size_bytes": 442009,
+  "notes": "وضع الألوان القسري: الصفحات الأرضية بتتحاسب وتظهر أرضية زي ما هي"
 }
