@@ -1,7 +1,7 @@
 {
-  "version": "1.17.3",
-  "package_url": "https://github.com/abdo4312/printshop-releases/releases/download/v1.17.3/printshop-update-1.17.3.zip",
-  "sha256": "be1f406d11dd7f4fea60143649787bc62fe563e3001997e3145961a57d1f045c",
-  "size_bytes": 442009,
-  "notes": "وضع الألوان القسري: الصفحات الأرضية بتتحاسب وتظهر أرضية زي ما هي"
+  "version": "1.17.4",
+  "package_url": "https://github.com/abdo4312/printshop-releases/releases/download/v1.17.4/printshop-update-1.17.4.zip",
+  "sha256": "28fa635b8092e4895f03021847719b10dcbdeb0c241a464ebe477209fb67ae31",
+  "size_bytes": 442043,
+  "notes": "طباعة الشريحتين والأربع شرايح: القلب بقى على الحافة الطويلة لأن الورقة بورتريت"
 }
