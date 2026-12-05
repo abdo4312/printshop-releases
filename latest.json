@@ -1,7 +1,7 @@
 {
-  "version": "1.18.3",
-  "package_url": "https://github.com/abdo4312/printshop-releases/releases/download/v1.18.3/printshop-update-1.18.3.zip",
-  "sha256": "ca70c2125b0066e3742f83f5e87669af99126d2cca95d250ebec3814a4c0a02e",
-  "size_bytes": 443823,
-  "notes": "أيقونة واسم البرنامج في شريط المهام بقوا برنت شوب بدل إلكترون"
+  "version": "1.18.4",
+  "package_url": "https://github.com/abdo4312/printshop-releases/releases/download/v1.18.4/printshop-update-1.18.4.zip",
+  "sha256": "231e498aa318d706d08c3595527ea7c1ce0e0128b391db1c20a87437d2a9dcb1",
+  "size_bytes": 443906,
+  "notes": "إصلاح: كتابة الصفحات بشرطات (2-3-29-30) بقت تتفهم صح وتبقي الصفحات دي بس"
 }
