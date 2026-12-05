@@ -1,7 +1,7 @@
 {
-  "version": "1.18.2",
-  "package_url": "https://github.com/abdo4312/printshop-releases/releases/download/v1.18.2/printshop-update-1.18.2.zip",
-  "sha256": "8bb46bfb00548c7a0512101fddee8c2e962cac40aa9b59d50ae3a2ca1b9891a6",
-  "size_bytes": 443697,
-  "notes": "الملف الوش واحد بقى بيطبع شغلانة واحدة حتى لو فيه صفحة بالعرض في النص — التجزئة للوش وضهر بس"
+  "version": "1.18.3",
+  "package_url": "https://github.com/abdo4312/printshop-releases/releases/download/v1.18.3/printshop-update-1.18.3.zip",
+  "sha256": "ca70c2125b0066e3742f83f5e87669af99126d2cca95d250ebec3814a4c0a02e",
+  "size_bytes": 443823,
+  "notes": "أيقونة واسم البرنامج في شريط المهام بقوا برنت شوب بدل إلكترون"
 }
