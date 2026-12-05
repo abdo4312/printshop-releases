@@ -1,7 +1,7 @@
 {
-  "version": "1.17.0",
-  "package_url": "https://github.com/abdo4312/printshop-releases/releases/download/v1.17.0/PrintShop-Update-v1.17.0.zip",
-  "sha256": "4bc83b5d6b9e2bd58b066aa0575cef4e5a3581c1c33699e67e747610b9eea72e",
-  "size_bytes": 441338,
-  "notes": "الحساب بقى بيتبع اختيارك: لو اخترت أبيض وأسود وش وضهر، كل الصفحات تتحسب أبيض وأسود — حتى لو التحليل شاف فيها ألوان أو أرضية. ولو اخترت ألوان، كل الصفحات تتحسب ألوان. وزي الأصل (تلقائي) بيحسب بتحليل كل صفحة زي ما هو. الأرقام بتتغير في الشاشة لحظيًا مع الاختيار، وفي الأوردر وفي إعادة الطباعة."
+  "version": "1.17.1",
+  "package_url": "https://github.com/abdo4312/printshop-releases/releases/download/v1.17.1/printshop-update-1.17.1.zip",
+  "sha256": "e6715012f17db8ce5322e8b3a27251bbbd68c3da57e6885f9862b0c2ec817e97",
+  "size_bytes": 441890,
+  "notes": "مراجعة ما قبل زحمة السبت: إصلاحات في دمج الملفات وتوزيع الشغل والحساب"
 }
