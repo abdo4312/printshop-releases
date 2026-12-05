@@ -1,7 +1,7 @@
 {
-  "version": "1.17.4",
-  "package_url": "https://github.com/abdo4312/printshop-releases/releases/download/v1.17.4/printshop-update-1.17.4.zip",
-  "sha256": "28fa635b8092e4895f03021847719b10dcbdeb0c241a464ebe477209fb67ae31",
-  "size_bytes": 442043,
-  "notes": "طباعة الشريحتين والأربع شرايح: القلب بقى على الحافة الطويلة لأن الورقة بورتريت"
+  "version": "1.18.0",
+  "package_url": "https://github.com/abdo4312/printshop-releases/releases/download/v1.18.0/printshop-update-1.18.0.zip",
+  "sha256": "a6ab8db4663ab2f0f9c04957b421b2df7e40916dd1f033119c4880781bbb53a6",
+  "size_bytes": 443302,
+  "notes": "جديد: شاشة منفصلة لكل عميل — ملفات وحساب كل عميل لوحدهم من غير ما يختلطوا"
 }
