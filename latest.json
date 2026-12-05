@@ -1,7 +1,7 @@
 {
-  "version": "1.18.4",
-  "package_url": "https://github.com/abdo4312/printshop-releases/releases/download/v1.18.4/printshop-update-1.18.4.zip",
-  "sha256": "231e498aa318d706d08c3595527ea7c1ce0e0128b391db1c20a87437d2a9dcb1",
-  "size_bytes": 443906,
-  "notes": "إصلاح: كتابة الصفحات بشرطات (2-3-29-30) بقت تتفهم صح وتبقي الصفحات دي بس"
+  "version": "1.19.0",
+  "package_url": "https://github.com/abdo4312/printshop-releases/releases/download/v1.19.0/printshop-update-1.19.0.zip",
+  "sha256": "74e819ea964936ed76a64b0d2bbd5c2c27f97943ff097e05a67876d911625961",
+  "size_bytes": 819314,
+  "notes": "شكل جديد: خطوط وألوان التصميم الجديد + وضع فاتح وغامق من الشريط اللي فوق — الشاشة الرئيسية بس، الباقي جاي"
 }
