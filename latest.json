@@ -1,7 +1,7 @@
 {
-  "version": "1.27.0",
-  "package_url": "https://github.com/abdo4312/printshop-releases/releases/download/v1.27.0/printshop-update-1.27.0.zip",
-  "sha256": "810193daeafdc1ff1e357b0e5684fd7a5716e50ec6d8e98883226090b3c0308e",
-  "size_bytes": 839015,
-  "notes": "صفحة العميل بقت كشف حساب كامل: رصيد الحساب، فلتر بالتاريخ، جدول عليه/له/الرصيد، وتفاصيل كل فاتورة عند الضغط عليها + طباعة كشف الحساب."
+  "version": "1.28.0",
+  "package_url": "https://github.com/abdo4312/printshop-releases/releases/download/v1.28.0/printshop-update-1.28.0.zip",
+  "sha256": "b35a3d267d17c89194ada6341cda719ad30ae7430048c7759587bcafa9f915da",
+  "size_bytes": 839705,
+  "notes": "تأخير بين الملفات عند الطباعة: كل مكنة تستنى بين ملف والتاني (الافتراضي 3 ثواني — يتظبط من الإعدادات، 0 = بدون تأخير)."
 }
