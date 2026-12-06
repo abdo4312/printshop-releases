@@ -1,7 +1,7 @@
 {
-  "version": "1.28.0",
-  "package_url": "https://github.com/abdo4312/printshop-releases/releases/download/v1.28.0/printshop-update-1.28.0.zip",
-  "sha256": "b35a3d267d17c89194ada6341cda719ad30ae7430048c7759587bcafa9f915da",
-  "size_bytes": 839705,
-  "notes": "تأخير بين الملفات عند الطباعة: كل مكنة تستنى بين ملف والتاني (الافتراضي 3 ثواني — يتظبط من الإعدادات، 0 = بدون تأخير)."
+  "version": "1.29.0",
+  "package_url": "https://github.com/abdo4312/printshop-releases/releases/download/v1.29.0/printshop-update-1.29.0.zip",
+  "sha256": "dda4c027251f4fc16795efd0408a2c43ec682bc18453b7d269ab6945bdb5b802",
+  "size_bytes": 840477,
+  "notes": "إصلاح تصنيف الأرضية: أوراق التدريبات والجداول الملونة على أبيض ترجع ملونة (قياس المساحة المصمتة + معايرة حارس النص)، والرسومات الكبيرة تفضل أرضية."
 }
