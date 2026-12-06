@@ -1,7 +1,7 @@
 {
-  "version": "1.21.0",
-  "package_url": "https://github.com/abdo4312/printshop-releases/releases/download/v1.21.0/printshop-update-1.21.0.zip",
-  "sha256": "449d801b644495af73483d81d2e46a021305a57aac39d4d8b2f83e54cbed4bff",
-  "size_bytes": 819058,
-  "notes": "إصلاح الأرضية: النص الملون على ورق أبيض بقى «ملون» مش «أرضية» + كلمة المشغّل بقت الموظّف"
+  "version": "1.22.0",
+  "package_url": "https://github.com/abdo4312/printshop-releases/releases/download/v1.22.0/printshop-update-1.22.0.zip",
+  "sha256": "c11921b7736bc08692984eeb962cfb36f55602b2685272dba316add57102177f",
+  "size_bytes": 821382,
+  "notes": "إعدادات «اللي يظهر في الشاشة الرئيسية» + طريقة دفع (نقدي/آجل/فيزا/إنستا باي) + إضافة عميل سريعة من لوحة الطلب"
 }
