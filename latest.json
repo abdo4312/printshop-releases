@@ -1,7 +1,7 @@
 {
-  "version": "1.23.0",
-  "package_url": "https://github.com/abdo4312/printshop-releases/releases/download/v1.23.0/printshop-update-1.23.0.zip",
-  "sha256": "02cac358c42b6f6bb83b0d3919d22297eb216d1b75c8cb602ca4a79bcb2379bc",
-  "size_bytes": 817757,
-  "notes": "أرضية أدق: رسمة كبيرة وصفحة مصورة بقوا أرضية، والكلام الملون والجداول لسه ملون"
+  "version": "1.24.0",
+  "package_url": "https://github.com/abdo4312/printshop-releases/releases/download/v1.24.0/printshop-update-1.24.0.zip",
+  "sha256": "a2f7c32fcf8187bdabaebbb396d7e964b43db34799d50460b80bc1c0b04bf971",
+  "size_bytes": 834492,
+  "notes": "إصلاحات مراجعة الكود الشاملة: إغلاق ثغرة ربط الجهاز، حماية واجهة البرنامج برمز خاص، نسخ احتياطي دوري أثناء التشغيل، وأرقام الحساب بقت مطابقة للطباعة (الصفحات المستبعدة لا تتحسب)"
 }
