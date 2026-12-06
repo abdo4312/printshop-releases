@@ -1,7 +1,7 @@
 {
-  "version": "1.31.1",
-  "package_url": "https://github.com/abdo4312/printshop-releases/releases/download/v1.31.1/printshop-update-1.31.1.zip",
-  "sha256": "697974ae09fc5885f14b3b2c2124cab533be027fa998f5192f3adee4afe52da9",
-  "size_bytes": 842972,
-  "notes": "إصلاح خطأ قفل الملف عند الإضافة (WinError 32): إغلاق حتمي لملف الـ PDF بعد الضغط، وتنظيف مؤقت لا يفشل الرفع، ورسالة عربي واضحة لو الملف مشغول."
+  "version": "1.32.0",
+  "package_url": "https://github.com/abdo4312/printshop-releases/releases/download/v1.32.0/printshop-update-1.32.0.zip",
+  "sha256": "8d33440b5c44b1df7eddd3ea767e0a9476d7488943cc47885420e3abad6e34fa",
+  "size_bytes": 846154,
+  "notes": "من مراجعة الفريق للتوزيع: شاشة المراجعة بقت تعرض كل ملف رايح أنهي طابعة قبل الطباعة؛ إصلاح حساب ملفات الصفحة الواحدة المدمجة (إعادة الطباعة مش هتكرر ملفات نجحت)؛ وحارس ضد طباعة ملف مرتين عند نقله أثناء الاستراحة."
 }
