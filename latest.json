@@ -1,7 +1,7 @@
 {
-  "version": "1.24.0",
-  "package_url": "https://github.com/abdo4312/printshop-releases/releases/download/v1.24.0/printshop-update-1.24.0.zip",
-  "sha256": "a2f7c32fcf8187bdabaebbb396d7e964b43db34799d50460b80bc1c0b04bf971",
-  "size_bytes": 834492,
-  "notes": "إصلاحات مراجعة الكود الشاملة: إغلاق ثغرة ربط الجهاز، حماية واجهة البرنامج برمز خاص، نسخ احتياطي دوري أثناء التشغيل، وأرقام الحساب بقت مطابقة للطباعة (الصفحات المستبعدة لا تتحسب)"
+  "version": "1.25.0",
+  "package_url": "https://github.com/abdo4312/printshop-releases/releases/download/v1.25.0/printshop-update-1.25.0.zip",
+  "sha256": "aa1e154fb5e4f60eb2fb33969b42f27aee01a970e62015e5d0972d7cc290ed2e",
+  "size_bytes": 831596,
+  "notes": "تخطيطات ستيتش وصلت لكل الشاشات: الرئيسية ومراجعة الطباعة والأسعار والإعدادات وسجل الطلبات والبطاقات والترخيص ومسح المستندات — نفس تنسيق التصميمات المعتمدة، مساحات أوسع وترتيب أوضح، من غير أي تغيير في طريقة الشغل أو بياناتك"
 }
