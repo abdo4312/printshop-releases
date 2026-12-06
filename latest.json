@@ -1,7 +1,7 @@
 {
-  "version": "1.30.0",
-  "package_url": "https://github.com/abdo4312/printshop-releases/releases/download/v1.30.0/printshop-update-1.30.0.zip",
-  "sha256": "c1cc451160e20383d2ba6525b53a575661aba304f860954c3bcdae2bafcbd6ea",
-  "size_bytes": 840725,
-  "notes": "إصلاح الأرضية (٢): سلايدات العناوين (شريط ملون فوق + عنوان على أبيض) ترجع ملونة — الأرضية باللون لازم اللون يغطي فعليًا 36% من الصفحة على الأقل."
+  "version": "1.31.0",
+  "package_url": "https://github.com/abdo4312/printshop-releases/releases/download/v1.31.0/printshop-update-1.31.0.zip",
+  "sha256": "bf2d202394d61d32e6246dee3e50a8192096162b0b224649ff96256e687c2ffd",
+  "size_bytes": 840458,
+  "notes": "إصلاحان: (1) توزيع الشغل على المكن بقى بالملف الكامل بالترتيب — مفيش ملف يتقسم على مكنتين. (2) الملفات الكبيرة (لحد 1 جيجا) تتضغط تلقائيًا عند الإضافة بدل ما تترفض، من غير ما البرنامج يهنّج."
 }
