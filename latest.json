@@ -1,7 +1,7 @@
 {
-  "version": "1.20.0",
-  "package_url": "https://github.com/abdo4312/printshop-releases/releases/download/v1.20.0/printshop-update-1.20.0.zip",
-  "sha256": "737fabf6fd3b8c063e3d766b046d7d4d8151e25ecf5b56f6f5ee39ebb702cad8",
-  "size_bytes": 817991,
-  "notes": "التصميم الجديد اكتمل: كل الصفحات بالشكل الجديد فاتح وغامق، ومراجعة الطلب أبيض على غامق دايمًا"
+  "version": "1.21.0",
+  "package_url": "https://github.com/abdo4312/printshop-releases/releases/download/v1.21.0/printshop-update-1.21.0.zip",
+  "sha256": "449d801b644495af73483d81d2e46a021305a57aac39d4d8b2f83e54cbed4bff",
+  "size_bytes": 819058,
+  "notes": "إصلاح الأرضية: النص الملون على ورق أبيض بقى «ملون» مش «أرضية» + كلمة المشغّل بقت الموظّف"
 }
