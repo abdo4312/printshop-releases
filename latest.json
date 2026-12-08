@@ -1,7 +1,7 @@
 {
-  "version": "1.32.0",
-  "package_url": "https://github.com/abdo4312/printshop-releases/releases/download/v1.32.0/printshop-update-1.32.0.zip",
-  "sha256": "8d33440b5c44b1df7eddd3ea767e0a9476d7488943cc47885420e3abad6e34fa",
-  "size_bytes": 846154,
-  "notes": "من مراجعة الفريق للتوزيع: شاشة المراجعة بقت تعرض كل ملف رايح أنهي طابعة قبل الطباعة؛ إصلاح حساب ملفات الصفحة الواحدة المدمجة (إعادة الطباعة مش هتكرر ملفات نجحت)؛ وحارس ضد طباعة ملف مرتين عند نقله أثناء الاستراحة."
+  "version": "1.33.0",
+  "package_url": "https://github.com/abdo4312/printshop-releases/releases/download/v1.33.0/PrintShop-Update-v1.33.0.zip",
+  "sha256": "b06936e01f90a1584836544b1a93662a12a60e2fc7d34a66cd383f04296a04e9",
+  "size_bytes": 856725,
+  "notes": "تحديد الصفحات بالدوس في معاينة الملف: checkbox على كل صفحة — دوسة تختار صفحة واحدة بس، Ctrl يزوّد صفحات متفرقة، Shift يعمل مدى، وضغط مطوّل على التاتش. مع زرار تراجع، والتحديد بيظهر مكتوب في خانة القائمة."
 }
