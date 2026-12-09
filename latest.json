@@ -1,7 +1,7 @@
 {
-  "version": "1.37.0",
-  "package_url": "https://github.com/abdo4312/printshop-releases/releases/download/v1.37.0/PrintShop-Update-v1.37.0.zip",
-  "sha256": "c6d893a7cf6bb71edee610f1e085f99524662a2096990283f1544f270e114d6b",
-  "size_bytes": 867709,
-  "notes": "التأخير المضبوط بقى يشتغل بين نسخ نفس الملف كمان: كل نسخة تخلص على المكنة، والثواني تتحسب، وبعدين النسخة اللي بعدها تتبعت — بنفس قواعد التأخير بين الملفات."
+  "version": "1.38.0",
+  "package_url": "https://github.com/abdo4312/printshop-releases/releases/download/v1.38.0/PrintShop-Update-v1.38.0.zip",
+  "sha256": "ab9a3d00235e58bfacad8026d058dfefb68e44aafa44196af34fa439fa0d0cb3",
+  "size_bytes": 861408,
+  "notes": "أسلوب إيقاع الطباعة: «الملفات ورا بعض» بورقة بيضا فاصلة بين ملفات نفس المكنة (والدمج بيقف في الوضع ده)، أو «ملف يستنى ملف» بتأخير الإعدادات. اختيار ثابت من صفحة الإعدادات، ودروب داون على الشاشة الرئيسية تقدر تظهره أو تخفيه من الإعدادات."
 }
