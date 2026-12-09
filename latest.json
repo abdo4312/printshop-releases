@@ -1,7 +1,7 @@
 {
-  "version": "1.36.1",
-  "package_url": "https://github.com/abdo4312/printshop-releases/releases/download/v1.36.1/PrintShop-Update-v1.36.1.zip",
-  "sha256": "5beacf961b43654d2d3dfa967bf86edda2b476a81c3f4e9b1c7f6634395d3b31",
-  "size_bytes": 865303,
-  "notes": "إصلاح مهم: محرر زوايا المسح كان مختفي تمامًا (العطل من تحديث الشكل) — دلوقتي ظاهر وبيتحرك صح، ومعاه إطار التحديد الجديد من 1.36.0: حرّك الإطار من النص، وكبّر وصغّر من البوردر، وEscape بيلغي السحب."
+  "version": "1.37.0",
+  "package_url": "https://github.com/abdo4312/printshop-releases/releases/download/v1.37.0/PrintShop-Update-v1.37.0.zip",
+  "sha256": "c6d893a7cf6bb71edee610f1e085f99524662a2096990283f1544f270e114d6b",
+  "size_bytes": 867709,
+  "notes": "التأخير المضبوط بقى يشتغل بين نسخ نفس الملف كمان: كل نسخة تخلص على المكنة، والثواني تتحسب، وبعدين النسخة اللي بعدها تتبعت — بنفس قواعد التأخير بين الملفات."
 }
