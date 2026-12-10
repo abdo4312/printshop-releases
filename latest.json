@@ -1,7 +1,7 @@
 {
-  "version": "1.40.0",
-  "package_url": "https://github.com/abdo4312/printshop-releases/releases/download/v1.40.0/PrintShop-Update-v1.40.0.zip",
-  "sha256": "206531a896b83e90b084e6deafbe6c60a41a2e4d33a54b77cd410bbff23a0575",
-  "size_bytes": 1990771,
-  "notes": "دعم أرشيفات RAR و7z وضغط ZIP القوي عبر محرك 7z مدمج"
+  "version": "1.41.0",
+  "package_url": "https://github.com/abdo4312/printshop-releases/releases/download/v1.41.0/PrintShop-Update-v1.41.0.zip",
+  "sha256": "268ac2f6f19576f9b02a924dbb4210b5efda17a35e6a6bf18d9f09e15839cafe",
+  "size_bytes": 1996773,
+  "notes": "تعلم سرعة المكن أوتوماتيك من زمن دورة الطابور — من غير معايرة يدوية"
 }
