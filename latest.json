@@ -1,1 +1,7 @@
-{"notes":"إصلاح إيقاع الطباعة على المكن اللي شغلها مش بيبان في طابور الويندوز (زي H2): البرنامج بقى يستنى زمن طباعة الملف اللي قبله متقدّر من عدد ورقه (ثانيتين للورقة) لو أكبر من ثواني التأخير المضبوطة، فالملف اللي بعده ما يروحش غير لما ورق اللي قبله يخلص فعلًا. المكن اللي طابورها باين شغلها زي ما هو بالظبط.","package_url":"https://github.com/abdo4312/printshop-releases/releases/download/v1.39.0/PrintShop-Update-v1.39.0.zip","sha256":"af9bed78ba30cdfaba300b01e6cd80ca28b6885a68be7e219ef313e25934370c","size_bytes":873510,"version":"1.39.0"}
+{
+  "version": "1.40.0",
+  "package_url": "https://github.com/abdo4312/printshop-releases/releases/download/v1.40.0/PrintShop-Update-v1.40.0.zip",
+  "sha256": "206531a896b83e90b084e6deafbe6c60a41a2e4d33a54b77cd410bbff23a0575",
+  "size_bytes": 1990771,
+  "notes": "دعم أرشيفات RAR و7z وضغط ZIP القوي عبر محرك 7z مدمج"
+}
