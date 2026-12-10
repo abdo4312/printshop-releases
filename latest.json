@@ -1,7 +1,1 @@
-{
-  "version": "1.41.0",
-  "package_url": "https://github.com/abdo4312/printshop-releases/releases/download/v1.41.0/PrintShop-Update-v1.41.0.zip",
-  "sha256": "268ac2f6f19576f9b02a924dbb4210b5efda17a35e6a6bf18d9f09e15839cafe",
-  "size_bytes": 1996773,
-  "notes": "تعلم سرعة المكن أوتوماتيك من زمن دورة الطابور — من غير معايرة يدوية"
-}
+{"notes":"أسلوب إيقاع الطباعة بقى لكل مجموعة من الكارت بتاعها — مجموعة تستنى ومجموعة ورا بعض في نفس الطلب","package_url":"https://github.com/abdo4312/printshop-releases/releases/download/v1.42.0/PrintShop-Update-v1.42.0.zip","sha256":"5171d9e7df779e7ce4a3a66965feb5b8736d3499b962dec8b2d738c3e3bd4886","size_bytes":1996912,"version":"1.42.0"}
