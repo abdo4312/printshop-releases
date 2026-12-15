@@ -1,7 +1,1 @@
-{
-  "version": "1.46.4",
-  "package_url": "https://raw.githubusercontent.com/abdo4312/printshop-releases/main/PrintShop-Update-v1.46.4.zip",
-  "sha256": "85e38987371862702a8b0dc2755d09093cc5390358d33c9110e0b60784fa7397",
-  "size_bytes": 2017883,
-  "notes": "طابور طباعة: ابعت أوردر وكمّل على العميل اللي بعده من غير انتظار"
-}
+{"version": "1.46.5", "package_url": "https://raw.githubusercontent.com/abdo4312/printshop-releases/main/PrintShop-Update-v1.46.5.zip", "sha256": "9354088ecec3dd75bea52aab10dd87ff00c4183c66db53af4f16abbdc1e64b87", "size_bytes": 2031248, "notes": "ترحيل سر الحماية تدريجيًا من غير كسر مفاتيح المحلات"}
