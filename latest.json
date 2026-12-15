@@ -1,1 +1,7 @@
-{"version": "1.46.3", "package_url": "https://raw.githubusercontent.com/abdo4312/printshop-releases/main/PrintShop-Update-v1.46.3.zip", "sha256": "6b8c6e17e7881f70d36d7f5f369265ccaf0414dcffafbe1a8b82297afda9b2e9", "size_bytes": 2016613, "notes": "رفع بار تصفير التجربة: نسخة أول تشغيل في ريجستري ويندوز"}
+{
+  "version": "1.46.4",
+  "package_url": "https://raw.githubusercontent.com/abdo4312/printshop-releases/main/PrintShop-Update-v1.46.4.zip",
+  "sha256": "85e38987371862702a8b0dc2755d09093cc5390358d33c9110e0b60784fa7397",
+  "size_bytes": 2017883,
+  "notes": "طابور طباعة: ابعت أوردر وكمّل على العميل اللي بعده من غير انتظار"
+}
